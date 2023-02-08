@@ -7,15 +7,20 @@ $schema: Dialog
   人物列表:
     - 姓名: 吴枫
       地址: https://res.pandateacher.com/QKNAE4A61668520897794.jpg
+      方向: left
+    - 姓名: 小南老师
+      地址: https://res.pandateacher.com/1WW8CTCM1675864451661.jpg
+      方向: right
   内容:
   - 旁白: 点击屏幕下方Enter键，对话就会继续。
  
   - 发言:
        谁: 吴枫
        说:
-        - 你好👏，我是吴枫
+        - 你好👏，我是吴枫，也是风变科技的CTO。
 
         - 欢迎访问和使用 ChatGPT 独立站，大家使用得还流畅吗？
+
   - 单选:
       选项:
       - 真不错，很流畅
@@ -39,7 +44,8 @@ $schema: Dialog
             - 只要你有着一颗“终身学习”的心，并寻找相似的学习组织，欢迎你加入我们，和我们一起学习AI知识，建立未来竞争所需的必要认知👇
         - 图片:
             地址: https://res.pandateacher.com/NB2IM8PQ1675859071447.png
-
+        - 撒花:
+        - 完课:
 
   
 
