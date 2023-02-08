@@ -95,8 +95,4 @@ $schema: Dialog
 
 
 
-  - 撒花: 
-  - CourseFinished: 
-  - 结束: 
-      描述: 期待与你相见👋
-      返回目录: 否
+
