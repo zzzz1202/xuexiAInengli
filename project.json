@@ -1,7 +1,7 @@
 {
   "name": "学习AI能力",
   "description": "学习AI能力",
-  "version": "0.0.12",
+  "version": "0.0.13",
   "main": "main",
   "input": "src",
   "output": "out",
