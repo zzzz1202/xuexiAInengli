@@ -2,8 +2,9 @@ $schema: Dialog
 
 对话:
   标题: 我是吴枫
-
-      
+  自动播放:
+    类型: global
+    播放间隔: 1
   人物列表:
     - 姓名: 吴枫
       地址: https://res.pandateacher.com/QKNAE4A61668520897794.jpg
@@ -36,7 +37,7 @@ $schema: Dialog
       - 除此之外，我们在各个平台（微信、钉钉、飞书、即刻等）开发了 体验AI生成内容工具（AI对话、AI画画）的通道🚀，让大家更方便地使用工具，提高工作效率👇
 
   - 图片:
-      地址: https://res.pandateacher.com/K2V45IP91675941830199.png
+      地址: https://res.pandateacher.com/P8YUSQE51673512303838.png
   - 发言:
       谁: 吴枫
       说:
