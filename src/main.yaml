@@ -51,6 +51,7 @@ $schema: Dialog
 
   - 图片:
       地址: https://res.pandateacher.com/K2V45IP91675941830199.png
+      对齐: 居中
   # - 发言:
   #     谁: 小南老师
   #     说:
