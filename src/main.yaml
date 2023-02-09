@@ -12,7 +12,9 @@ $schema: Dialog
       地址: https://res.pandateacher.com/1WW8CTCM1675864451661.jpg
       方向: right
   内容:
- 
+  - 旁白: 点击下方【Enter】，对话将会继续
+
+
   - 发言:
        谁: 吴枫
        说:
