@@ -13,7 +13,7 @@ $schema: Dialog
       地址: https://res.pandateacher.com/1WW8CTCM1675864451661.jpg
       方向: right
   内容:
-  - 旁白: 点击屏幕下方Enter键，对话就会继续。
+  # - 旁白: 点击屏幕下方Enter键，对话就会继续。
 
 
   - 发言:
